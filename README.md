@@ -1,6 +1,8 @@
 # QIX
 QIX for the PC and QIX for KIM-1 or other 6502 machine
 
+![screenshot](SCREENSHOT QIX.bmp)
+
 ## Origin
 QIX is a very old program. This version is based upon a Pascal version (Turbo Pascal) on CP/M. Which in turn was derived from even older versions.
 It is using the VT100 graphics drawing character set to paint the playing field.
