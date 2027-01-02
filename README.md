@@ -1,4 +1,8 @@
-# QIX
+# VT100 games for PC and and 6502 with an ACIA (such as 6850)
+
+[QIX](#a conquer land game)
+
+## QIX
 QIX for the PC and QIX for a 6502 machine with an ACIA 6850 or similar
 
 ![screenshot](SCREENSHOTQIX.bmp)
