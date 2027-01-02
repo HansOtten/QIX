@@ -27,6 +27,7 @@ Easy to adapt to any serial I/O.
  Start   : $2000, from the KIM-1 monitor on the TTY
  Terminal: 24 x 80, VT100 line drawing characters, 9600 baud advised
 
- Assemble:  ptasm -65 -m -dACIA QIXKIM.ASM QIXACIA.PAP   6850 ACIA at $1620
-           (works on KIM-1 Simulator, Corsham KIM Clone)
+ Assemble:  ptasm -65 -m  QIXACIA.ASM QIXACIA.PAP     
+            6850 ACIA at $1620  
+            (works on KIM-1 Simulator, Corsham KIM Clone with ACIA)
 
