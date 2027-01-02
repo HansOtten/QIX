@@ -1,5 +1,5 @@
 # QIX
-QIX for the PC and QIX fora  6502 machine with an ACIA 6850 or similar
+QIX for the PC and QIX for a 6502 machine with an ACIA 6850 or similar
 
 ![screenshot](SCREENSHOTQIX.bmp)
 
