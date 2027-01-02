@@ -22,7 +22,7 @@ Conversion to Turbo Pascal   : Jeff Duncan
                                for Hans Otten, retro.hansotten.nl  
 
 ## Pascal version
-A direct port of the Turbo pascal code to Freepascal.
+A direct port of the Turbo Pascal code to Freepascal.
 Build with fpc qix.pas
 
 ## 6502 version
@@ -35,11 +35,13 @@ Easy to adapt to any serial I/O.
 
  Assemble:  ptasm -65 -m  QIXACIA.ASM QIXACIA.PAP     
             6850 ACIA at $1620  
-            (works on KIM-1 Simulator, Corsham KIM Clone with ACIA)
+            (works on KIM-1 Simulator (settings to 1 MHZ clcokspeed), Corsham KIM Clone with ACIA)
 
  # LADDER
 
- A FreePascal and 6502 assembler with ACI remake of the classic Yahoo Software game LADDER
+ A FreePascal and 6502 assembler with ACIA 6850 remake of the classic Yahoo Software game LADDER
+
+ See the QIX description, same method of compiling/assembling.
 
 ![screenshot](SCREENSHOTLADDER.jpg)
 
